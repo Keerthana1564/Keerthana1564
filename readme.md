@@ -1,8 +1,29 @@
+<!--
+=====================================================================
+ SETUP GUIDE (only you can see this, it does not show on GitHub)
+=====================================================================
+ 1. Create a PUBLIC repo named exactly:  Keerthana1564
+    (same as your username, this makes the README show on your profile)
+ 2. Upload this file as:  README.md   (repo root)
+ 3. Upload the snake file as:  .github/workflows/snake.yml
+    (GitHub > Add file > Create new file > type the full path above)
+ 4. Repo Settings > Actions > General > Workflow permissions >
+    choose "Read and write permissions" > Save
+ 5. Repo > Actions tab > "Generate Snake Animation" > Run workflow
+    Wait about 1 minute. The snake appears in the Contribution Snake section.
+ 6. Link each project title below to its repo once you have pushed them.
+
+ NOTE: no blank lines inside the centered <div> and <p> blocks below,
+ otherwise GitHub breaks the center alignment. Keep it that way.
+=====================================================================
+-->
+
+<!-- ============================ HEADER ============================ -->
 <div align="center">
-  <img src="assets/header.svg" alt="Keerthana B banner" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=2500&pause=60000&color=A0522D&center=true&vCenter=true&width=720&height=70&lines=KEERTHANA+B" alt="Keerthana B"/>
   <br/>
-  <a href="https://github.com/Keerthana1564"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A0522D&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Keerthana+%F0%9F%91%8B;ISE+Graduate+%F0%9F%8E%93+Class+of+2026;Turning+data+into+insights+%F0%9F%93%8A;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;Python+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+ML;Open+to+entry-level+roles+%F0%9F%9A%80" alt="Typing SVG"/></a>
-  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=6B3A24&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Keerthana+%F0%9F%91%8B;ISE+Graduate+%F0%9F%8E%93+Class+of+2026;Turning+data+into+insights+%F0%9F%93%8A;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;Python+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+ML;Open+to+entry-level+roles+%F0%9F%9A%80" alt="Typing animation"/>
+  <br/><br/>
   <a href="https://www.linkedin.com/in/keerthana-b-125a322a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:keerthanab734@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/Keerthana1564"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -11,6 +32,7 @@
 
 ---
 
+<!-- ============================ ABOUT ============================= -->
 ## 👩‍💻 About Me
 
 ```python
@@ -18,7 +40,7 @@ class Keerthana:
     def __init__(self):
         self.name      = "Keerthana B"
         self.location  = "Bengaluru, India 📍"
-        self.degree    = "B.E. Information Science & Engineering (2022–2026)"
+        self.degree    = "B.E. Information Science & Engineering (2022-2026)"
         self.now       = "Python Full Stack & Data Science @ QSpiders"
         self.languages = ["Python", "SQL", "JavaScript", "HTML", "CSS"]
         self.tools     = ["Pandas", "Matplotlib", "OpenCV", "YOLOv5", "Open3D", "Power BI", "Excel"]
@@ -37,6 +59,7 @@ class Keerthana:
 
 ---
 
+<!-- =========================== TECH STACK ========================= -->
 ## 🧰 Tech Arsenal
 
 <div align="center">
@@ -115,6 +138,7 @@ mindmap
 
 ---
 
+<!-- ============================ PROJECTS ========================== -->
 ## 🚀 Featured Projects
 
 <table>
@@ -186,6 +210,7 @@ flowchart LR
 
 ---
 
+<!-- ============================ JOURNEY =========================== -->
 ## 🛤️ My Journey
 
 ```mermaid
@@ -200,6 +225,7 @@ timeline
 
 ---
 
+<!-- ========================= CERTIFICATIONS ======================= -->
 ## 📜 Certifications & Internships
 
 | 🏅 | Credential | Issuer |
@@ -213,29 +239,30 @@ timeline
 
 ---
 
+<!-- ============================ ANALYTICS ========================= -->
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Keerthana1564&show_icons=true&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&icon_color=a0522d&text_color=3b2a20&theme=default" alt="stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthana1564&layout=compact&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&text_color=3b2a20" alt="top languages"/>
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Keerthana1564&hide_border=true&background=f4d9d0&ring=a0522d&fire=a0522d&currStreakLabel=6b3a24" alt="streak"/>
 </p>
 
-<h3 align="center">🐍 Contribution Snake</h3>
-
+<!-- ======================== CONTRIBUTION SNAKE ==================== -->
+<h2 align="center">🐍 Contribution Snake</h2>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg"/>
-    <img alt="snake animation (appears after the workflow runs once)" src="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg"/>
+    <img alt="Snake animation (appears after the workflow runs once)" src="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg"/>
   </picture>
 </p>
 
 ---
 
+<!-- ============================== GOALS =========================== -->
 ## 🎯 Goals for 2027
 
 - [x] Graduate with a B.E. in Information Science & Engineering
@@ -247,10 +274,9 @@ timeline
 
 ---
 
+<!-- ============================== FOOTER ========================== -->
 <div align="center">
   <img src="https://img.shields.io/badge/Crafted%20with-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <br/><br/>
-  <b>⭐ If you like what you see, drop a star and say hi! ⭐</b>
-  <br/><br/>
-  <img src="assets/footer.svg" alt="footer" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1500&color=A0522D&center=true&vCenter=true&width=600&lines=%E2%AD%90+Thanks+for+stopping+by!+%E2%AD%90;Drop+a+star+and+say+hi!" alt="footer"/>
 </div>
