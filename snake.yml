@@ -1,28 +1,56 @@
+# =====================================================================
+#  SNAKE ANIMATION WORKFLOW
+# =====================================================================
+#  WHERE TO PUT THIS FILE
+#    Upload it to your profile repo (Keerthana1564/Keerthana1564) at:
+#        .github/workflows/snake.yml
+#
+#  ONE-TIME SETUP
+#    1. Repo Settings > Actions > General > Workflow permissions
+#       choose "Read and write permissions" and click Save.
+#    2. Repo > Actions tab > "Generate Snake Animation" > Run workflow.
+#    3. Wait about 1 minute. It creates a branch named "output" that holds
+#       github-snake.svg and github-snake-dark.svg, which README.md uses.
+#
+#  AFTER THAT
+#    It refreshes by itself every day, and on every push to main.
+#
+#  IF THE SNAKE IS STILL BROKEN
+#    - Check the Actions tab for a red failed run and open its log.
+#    - Make sure your default branch is called "main" (else change it below).
+#    - Make sure the repo is public and named exactly Keerthana1564.
+# =====================================================================
+
 name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at midnight UTC
-  workflow_dispatch:
+    - cron: "0 0 * * *"      # every day at 00:00 UTC
+  workflow_dispatch:          # lets you click "Run workflow" manually
   push:
-    branches: [main]
+    branches:
+      - main                  # change if your default branch has another name
 
 permissions:
-  contents: write
+  contents: write             # needed to publish the "output" branch
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: Platane/snk/svg-only@v3
+      # Step 1: draw the snake from your contribution graph
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      # Step 2: push the SVGs to the "output" branch
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
