@@ -1,20 +1,12 @@
-<!-- Animated header -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Keerthana%20B&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20%26%20Vision%20Enthusiast&descSize=18&descAlignY=58" alt="header" width="100%"/>
-
-<!-- Typing animation -->
-<a href="https://github.com/Keerthana1564">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A0522D&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Keerthana+%F0%9F%91%8B;ISE+Graduate+%F0%9F%8E%93+Class+of+2026;Turning+data+into+insights+%F0%9F%93%8A;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;Python+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+ML;Open+to+entry-level+roles+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/keerthana-b-125a322a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:keerthanab734@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Keerthana1564"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=Keerthana1564&label=Profile%20Views&color=a0522d&style=for-the-badge"/>
-
+  <img src="assets/header.svg" alt="Keerthana B banner" width="100%"/>
+  <br/>
+  <a href="https://github.com/Keerthana1564"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A0522D&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Keerthana+%F0%9F%91%8B;ISE+Graduate+%F0%9F%8E%93+Class+of+2026;Turning+data+into+insights+%F0%9F%93%8A;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;Python+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+ML;Open+to+entry-level+roles+%F0%9F%9A%80" alt="Typing SVG"/></a>
+  <br/>
+  <a href="https://www.linkedin.com/in/keerthana-b-125a322a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:keerthanab734@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/Keerthana1564"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Keerthana1564&label=Profile%20Views&color=a0522d&style=for-the-badge"/>
 </div>
 
 ---
@@ -48,9 +40,15 @@ class Keerthana:
 ## 🧰 Tech Arsenal
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,js,html,css,oracle,pandas,opencv,matplotlib,powerbi,git,github,vscode&perline=6" alt="skills"/>
-
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,opencv,git,github,vscode&perline=8" alt="skills"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/YOLOv5-00BFFF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Open3D-555555?style=for-the-badge"/>
 </div>
 
 <details>
@@ -217,28 +215,24 @@ timeline
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Keerthana1564&show_icons=true&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&icon_color=a0522d&text_color=3b2a20&theme=default" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthana1564&layout=compact&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&text_color=3b2a20" alt="top languages"/>
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Keerthana1564&show_icons=true&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&icon_color=a0522d&text_color=3b2a20&theme=default" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthana1564&layout=compact&hide_border=true&bg_color=0,f4d9d0,e8b9a8&title_color=6b3a24&text_color=3b2a20" alt="top languages"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Keerthana1564&hide_border=true&background=f4d9d0&ring=a0522d&fire=a0522d&currStreakLabel=6b3a24" alt="streak"/>
+</p>
 
-<img src="https://streak-stats.demolab.com?user=Keerthana1564&hide_border=true&background=f4d9d0&ring=a0522d&fire=a0522d&currStreakLabel=6b3a24" alt="streak"/>
+<h3 align="center">🐍 Contribution Snake</h3>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Keerthana1564&theme=flat&no-frame=true&row=1&column=6" alt="trophies"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthana1564&bg_color=ffffff&color=a0522d&line=a0522d&point=6b3a24&area=true&hide_border=true" alt="activity graph"/>
-
-</div>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg" />
-</picture>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg"/>
+    <img alt="snake animation (appears after the workflow runs once)" src="https://raw.githubusercontent.com/Keerthana1564/Keerthana1564/output/github-snake.svg"/>
+  </picture>
+</p>
 
 ---
 
@@ -254,11 +248,9 @@ timeline
 ---
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Crafted%20with-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-
-**⭐ If you like what you see, drop a star and say hi! ⭐**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
-
+  <img src="https://img.shields.io/badge/Crafted%20with-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <br/><br/>
+  <b>⭐ If you like what you see, drop a star and say hi! ⭐</b>
+  <br/><br/>
+  <img src="assets/footer.svg" alt="footer" width="100%"/>
 </div>
